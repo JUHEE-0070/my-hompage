@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이주희</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #f0f6ff;
+      color: #111827;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 24px;
+      max-width: 700px;
+      width: 100%;
+      padding: 4rem;
+      box-shadow: 0 8px 40px rgba(37, 99, 235, 0.10);
+    }
+
+    /* 이름 */
+    .name {
+      font-size: 3.5rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #1e3a8a;
+      line-height: 1;
+    }
+
+    /* 한 줄 소개 */
+    .intro {
+      margin-top: 1.2rem;
+      font-size: 1.35rem;
+      font-weight: 500;
+      color: #374151;
+      line-height: 1.6;
+    }
+
+    /* 구분선 */
+    .divider {
+      margin: 2.5rem 0;
+      border: none;
+      border-top: 2px solid #dbeafe;
+    }
+
+    /* 섹션 제목 */
+    .section-label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #2563eb;
+      margin-bottom: 1.2rem;
+    }
+
+    /* 좋아하는 것 카드들 */
+    .favorites {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .fav-card {
+      background: #eff6ff;
+      border: 2px solid #bfdbfe;
+      border-radius: 16px;
+      padding: 1.4rem 1.8rem;
+      text-align: center;
+      flex: 1;
+      min-width: 140px;
+    }
+
+    .fav-emoji {
+      font-size: 2.4rem;
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    .fav-text {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #1e40af;
+    }
+
+    /* 연락처 */
+    .contact-link {
+      display: inline-block;
+      margin-top: 0.4rem;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #2563eb;
+      text-decoration: none;
+      border-bottom: 2px solid #bfdbfe;
+      padding-bottom: 2px;
+      transition: color 0.15s, border-color 0.15s;
+    }
+
+    .contact-link:hover {
+      color: #1d4ed8;
+      border-color: #2563eb;
+    }
+
+    /* 푸터 */
+    .footer {
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      color: #9ca3af;
+      text-align: right;
+    }
+
+    @media (max-width: 520px) {
+      .card { padding: 2.5rem 1.8rem; }
+      .name { font-size: 2.6rem; }
+      .intro { font-size: 1.1rem; }
+      .fav-card { min-width: 100px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+
+    <div class="name">이주희</div>
+    <div class="intro">소상공인을 위한 구조프로그램을 만드는 사람이야</div>
+
+    <hr class="divider" />
+
+    <div class="section-label">좋아하는 것</div>
+    <div class="favorites">
+      <div class="fav-card">
+        <span class="fav-emoji">💙</span>
+        <span class="fav-text">파랑</span>
+      </div>
+      <div class="fav-card">
+        <span class="fav-emoji">🥕</span>
+        <span class="fav-text">당근</span>
+      </div>
+      <div class="fav-card">
+        <span class="fav-emoji">🌊</span>
+        <span class="fav-text">바다</span>
+      </div>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="section-label">연락처</div>
+    <a class="contact-link" href="mailto:ljhcahrming@gmail.com">ljhcahrming@gmail.com</a>
+
+    <div class="footer">© 2026 이주희</div>
+
+  </div>
+</body>
+</html>
